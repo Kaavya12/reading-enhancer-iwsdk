@@ -1,0 +1,223 @@
+.toggle-status-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  border: 2px solid rgba(0, 0, 0, 0.1);
+  font-size: 24px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.toggle-status-btn:hover {
+  transform: scale(1.1);
+  background: rgba(255, 255, 255, 1);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.toggle-status-btn:active {
+  transform: scale(0.95);
+}
+
+.status-panel {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  width: 320px;
+  max-height: 80vh;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  z-index: 999;
+  overflow-y: auto;
+  animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.status-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+.status-header h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #333;
+  font-weight: 600;
+}
+
+.refresh-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.refresh-btn:hover {
+  transform: rotate(180deg);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.refresh-btn:active {
+  transform: rotate(180deg) scale(0.9);
+}
+
+.status-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.status-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.status-item .label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #666;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-item .value {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+
+.mood-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.mood-badge[data-mood='tense'] {
+  background: rgba(255, 69, 0, 0.2);
+  color: #c23b00;
+}
+
+.mood-badge[data-mood='peaceful'] {
+  background: rgba(144, 238, 144, 0.3);
+  color: #2d8b2d;
+}
+
+.mood-badge[data-mood='mysterious'] {
+  background: rgba(75, 0, 130, 0.2);
+  color: #4b0082;
+}
+
+.mood-badge[data-mood='adventurous'] {
+  background: rgba(255, 215, 0, 0.3);
+  color: #cc8800;
+}
+
+.mood-badge[data-mood='romantic'] {
+  background: rgba(255, 105, 180, 0.2);
+  color: #cc0066;
+}
+
+.mood-badge[data-mood='dark'] {
+  background: rgba(50, 50, 50, 0.3);
+  color: #1a1a1a;
+}
+
+.mood-badge[data-mood='whimsical'] {
+  background: rgba(173, 216, 230, 0.3);
+  color: #4682b4;
+}
+
+.intensity-bar {
+  width: 100%;
+  height: 8px;
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 4px 0;
+}
+
+.intensity-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  transition: width 0.5s ease;
+  border-radius: 4px;
+}
+
+.text-snippet {
+  margin-top: 8px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.text-snippet .snippet {
+  font-style: italic;
+  color: #555;
+  font-size: 13px;
+  line-height: 1.5;
+  padding: 8px;
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 6px;
+  display: block;
+  margin-top: 4px;
+}
+
+.status-loading {
+  text-align: center;
+  padding: 20px 0;
+}
+
+.status-loading p {
+  margin: 8px 0;
+  color: #666;
+  font-size: 14px;
+}
+
+.status-loading .hint {
+  font-size: 12px;
+  color: #999;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .status-panel {
+    width: calc(100vw - 40px);
+    right: 20px;
+  }
+}

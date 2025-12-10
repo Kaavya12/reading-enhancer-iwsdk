@@ -1,0 +1,704 @@
+{
+  "settings": {
+    "urban": [
+      {
+        "file": "453167__florianreichelt__lightly-snowing.wav",
+        "volume": 0.6,
+        "tags": [
+          "city",
+          "traffic",
+          "ambient",
+          "duration:126s"
+        ]
+      },
+      {
+        "file": "447395__florianreichelt__wooshes.wav",
+        "volume": 0.6,
+        "tags": [
+          "city",
+          "traffic",
+          "ambient",
+          "duration:12s"
+        ]
+      },
+      {
+        "file": "466955__felixblume__night-close-to-a-river-crickets-and-frogs-bird-sometimes.wav",
+        "volume": 0.6,
+        "tags": [
+          "urban",
+          "street",
+          "background",
+          "duration:172s"
+        ]
+      }
+    ],
+    "forest": [
+      {
+        "file": "447806__florianreichelt__light-wooshes.wav",
+        "volume": 0.6,
+        "tags": [
+          "birds",
+          "chirping",
+          "nature",
+          "duration:11s"
+        ]
+      },
+      {
+        "file": "466955__felixblume__night-close-to-a-river-crickets-and-frogs-bird-sometimes.wav",
+        "volume": 0.6,
+        "tags": [
+          "birds",
+          "chirping",
+          "nature",
+          "duration:172s"
+        ]
+      },
+      {
+        "file": "563571__cinetony__wind-in-forest-with-creaking-tree.wav",
+        "volume": 0.6,
+        "tags": [
+          "wind",
+          "trees",
+          "forest",
+          "duration:124s"
+        ]
+      },
+      {
+        "file": "447810__florianreichelt__wheat-field-ambience.wav",
+        "volume": 0.6,
+        "tags": [
+          "wind",
+          "trees",
+          "forest",
+          "duration:61s"
+        ]
+      }
+    ],
+    "ocean": [
+      {
+        "file": "466955__felixblume__night-close-to-a-river-crickets-and-frogs-bird-sometimes.wav",
+        "volume": 0.6,
+        "tags": [
+          "ocean",
+          "waves",
+          "beach",
+          "duration:172s"
+        ]
+      },
+      {
+        "file": "550915__profispiesser__bgsasc-water-beach-ocean-waves-constant-splashing-rocks-many-small-waves-greece-16.wav",
+        "volume": 0.6,
+        "tags": [
+          "ocean",
+          "waves",
+          "beach",
+          "duration:103s"
+        ]
+      },
+      {
+        "file": "466955__felixblume__night-close-to-a-river-crickets-and-frogs-bird-sometimes.wav",
+        "volume": 0.6,
+        "tags": [
+          "seagulls",
+          "birds",
+          "coast",
+          "duration:172s"
+        ]
+      }
+    ],
+    "indoor": [
+      {
+        "file": "563765__florianreichelt__fire-auto-car-on-fire.mp3",
+        "volume": 0.6,
+        "tags": [
+          "fireplace",
+          "fire",
+          "crackling",
+          "duration:18s"
+        ]
+      },
+      {
+        "file": "171043__st303__mechanical-alarm-clock-is-ticking-slava.wav",
+        "volume": 0.6,
+        "tags": [
+          "clock",
+          "ticking",
+          "tick-tock",
+          "duration:122s"
+        ]
+      },
+      {
+        "file": "751329__klankbeeld__room-tone-apartment-656-am-240215_0663.ogg",
+        "volume": 0.6,
+        "tags": [
+          "room",
+          "tone",
+          "ambient",
+          "duration:66s"
+        ]
+      }
+    ],
+    "space": [
+      {
+        "file": "209570__speedenza__found-in-space-19.wav",
+        "volume": 0.6,
+        "tags": [
+          "space",
+          "ambient",
+          "sci-fi",
+          "duration:36s"
+        ]
+      },
+      {
+        "file": "255401__opticreep__weirdsci-finoise.wav",
+        "volume": 0.6,
+        "tags": [
+          "space",
+          "ambient",
+          "sci-fi",
+          "duration:7s"
+        ]
+      },
+      {
+        "file": "453167__florianreichelt__lightly-snowing.wav",
+        "volume": 0.6,
+        "tags": [
+          "drone",
+          "deep",
+          "ambient",
+          "duration:126s"
+        ]
+      }
+    ],
+    "fantasy": [
+      {
+        "file": "447810__florianreichelt__wheat-field-ambience.wav",
+        "volume": 0.6,
+        "tags": [
+          "wind",
+          "magical",
+          "ethereal",
+          "duration:61s"
+        ]
+      },
+      {
+        "file": "453167__florianreichelt__lightly-snowing.wav",
+        "volume": 0.6,
+        "tags": [
+          "fantasy",
+          "ambient",
+          "mystical",
+          "duration:126s"
+        ]
+      }
+    ],
+    "historical": [
+      {
+        "file": "456236__straget__antique-wall-clock.wav",
+        "volume": 0.6,
+        "tags": [
+          "clock",
+          "old",
+          "antique",
+          "duration:9s"
+        ]
+      },
+      {
+        "file": "763828__shangusburger__crwdcele_large-crowd-unison-surprise-cheering_shanevincent_gsc24_xy-akg214-96k.wav",
+        "volume": 0.6,
+        "tags": [
+          "crowd",
+          "murmur",
+          "voices",
+          "duration:8s"
+        ]
+      }
+    ]
+  },
+  "weather": {
+    "rainy": [
+      {
+        "file": "447806__florianreichelt__light-wooshes.wav",
+        "volume": 0.5,
+        "tags": [
+          "rain",
+          "gentle",
+          "light",
+          "duration:11s"
+        ]
+      },
+      {
+        "file": "453167__florianreichelt__lightly-snowing.wav",
+        "volume": 0.5,
+        "tags": [
+          "rain",
+          "gentle",
+          "light",
+          "duration:126s"
+        ]
+      }
+    ],
+    "stormy": [
+      {
+        "file": "400402__inspectorj__rain-car-interior-a.wav",
+        "volume": 0.5,
+        "tags": [
+          "rain",
+          "heavy",
+          "storm",
+          "duration:36s"
+        ]
+      },
+      {
+        "file": "34777__digifishmusic__binaural-thunder-a-short.wav",
+        "volume": 0.5,
+        "tags": [
+          "thunder",
+          "distant",
+          "rumble",
+          "duration:12s"
+        ]
+      },
+      {
+        "file": "583740__gombar_bendeguz__night-village-edge-with-away-storm.wav",
+        "volume": 0.5,
+        "tags": [
+          "storm",
+          "wind",
+          "intense",
+          "duration:129s"
+        ]
+      }
+    ],
+    "snowy": [
+      {
+        "file": "453168__florianreichelt__footsteps-in-fresh-snow.wav",
+        "volume": 0.5,
+        "tags": [
+          "wind",
+          "howling",
+          "cold",
+          "duration:17s"
+        ]
+      },
+      {
+        "file": "405601__dblover__howling-wind-ambience.mp3",
+        "volume": 0.5,
+        "tags": [
+          "wind",
+          "howling",
+          "cold",
+          "duration:85s"
+        ]
+      }
+    ],
+    "foggy": [
+      {
+        "file": "147303__dwoboyle__ambiance-eerie_wind-001.wav",
+        "volume": 0.5,
+        "tags": [
+          "wind",
+          "eerie",
+          "subtle",
+          "duration:150s"
+        ]
+      }
+    ]
+  },
+  "mood": {
+    "tense": [
+      {
+        "file": "381153__16coreyn__wind-trees-and-tags.wav",
+        "volume": 0.3,
+        "tags": [
+          "heartbeat",
+          "slow",
+          "pulse",
+          "duration:22s"
+        ]
+      },
+      {
+        "file": "126890__bulbastre__dark-ambient-high-pitch-tone-scifi.wav",
+        "volume": 0.3,
+        "tags": [
+          "drone",
+          "ominous",
+          "dark",
+          "duration:61s"
+        ]
+      },
+      {
+        "file": "381153__16coreyn__wind-trees-and-tags.wav",
+        "volume": 0.3,
+        "tags": [
+          "heartbeat",
+          "slow",
+          "pulse",
+          "duration:22s"
+        ]
+      },
+      {
+        "file": "126890__bulbastre__dark-ambient-high-pitch-tone-scifi.wav",
+        "volume": 0.3,
+        "tags": [
+          "drone",
+          "ominous",
+          "dark",
+          "duration:61s"
+        ]
+      },
+      {
+        "file": "453167__florianreichelt__lightly-snowing.wav",
+        "volume": 0.3,
+        "tags": [
+          "suspense",
+          "tension",
+          "ambient",
+          "duration:126s"
+        ]
+      },
+      {
+        "file": "190009__aiwha__woman-breathing-1.wav",
+        "volume": 0.3,
+        "tags": [
+          "breathing",
+          "heavy",
+          "stress",
+          "duration:33s"
+        ]
+      }
+    ],
+    "mysterious": [
+      {
+        "file": "196607__waveplaysfx__eerie-fx-full.wav",
+        "volume": 0.3,
+        "tags": [
+          "whispers",
+          "eerie",
+          "voices",
+          "duration:142s"
+        ]
+      },
+      {
+        "file": "8323__levinj__powerwords-english.wav",
+        "volume": 0.3,
+        "tags": [
+          "mysterious",
+          "ambient",
+          "spooky",
+          "duration:24s"
+        ]
+      },
+      {
+        "file": "196607__waveplaysfx__eerie-fx-full.wav",
+        "volume": 0.3,
+        "tags": [
+          "whispers",
+          "eerie",
+          "voices",
+          "duration:142s"
+        ]
+      },
+      {
+        "file": "8323__levinj__powerwords-english.wav",
+        "volume": 0.3,
+        "tags": [
+          "mysterious",
+          "ambient",
+          "spooky",
+          "duration:24s"
+        ]
+      },
+      {
+        "file": "8323__levinj__powerwords-english.wav",
+        "volume": 0.3,
+        "tags": [
+          "enigma",
+          "suspense",
+          "mysterious",
+          "duration:24s"
+        ]
+      },
+      {
+        "file": "8323__levinj__powerwords-english.wav",
+        "volume": 0.3,
+        "tags": [
+          "strange",
+          "unknown",
+          "mystery",
+          "duration:24s"
+        ]
+      }
+    ],
+    "dark": [
+      {
+        "file": "126890__bulbastre__dark-ambient-high-pitch-tone-scifi.wav",
+        "volume": 0.3,
+        "tags": [
+          "dark",
+          "ominous",
+          "scary",
+          "duration:61s"
+        ]
+      },
+      {
+        "file": "320830__hybrid_v__horror-suspense-drone-texture.wav",
+        "volume": 0.3,
+        "tags": [
+          "horror",
+          "ambient",
+          "drone",
+          "duration:66s"
+        ]
+      },
+      {
+        "file": "126890__bulbastre__dark-ambient-high-pitch-tone-scifi.wav",
+        "volume": 0.3,
+        "tags": [
+          "dark",
+          "ominous",
+          "scary",
+          "duration:61s"
+        ]
+      },
+      {
+        "file": "320830__hybrid_v__horror-suspense-drone-texture.wav",
+        "volume": 0.3,
+        "tags": [
+          "horror",
+          "ambient",
+          "drone",
+          "duration:66s"
+        ]
+      },
+      {
+        "file": "462787__qfox123__demon-roars.wav",
+        "volume": 0.3,
+        "tags": [
+          "creepy",
+          "haunting",
+          "sinister",
+          "duration:14s"
+        ]
+      },
+      {
+        "file": "126890__bulbastre__dark-ambient-high-pitch-tone-scifi.wav",
+        "volume": 0.3,
+        "tags": [
+          "nightmare",
+          "fear",
+          "dark",
+          "duration:61s"
+        ]
+      }
+    ],
+    "peaceful": [
+      {
+        "file": "8323__levinj__powerwords-english.wav",
+        "volume": 0.3,
+        "tags": [
+          "peaceful",
+          "calm",
+          "ambient",
+          "duration:24s"
+        ]
+      },
+      {
+        "file": "453167__florianreichelt__lightly-snowing.wav",
+        "volume": 0.3,
+        "tags": [
+          "peaceful",
+          "calm",
+          "ambient",
+          "duration:126s"
+        ]
+      },
+      {
+        "file": "440606__florianreichelt__gong-in-zen-buddhism.wav",
+        "volume": 0.3,
+        "tags": [
+          "meditation",
+          "zen",
+          "tranquil",
+          "duration:33s"
+        ]
+      },
+      {
+        "file": "266419__shadowisp__ancient-spirits.wav",
+        "volume": 0.3,
+        "tags": [
+          "soft",
+          "gentle",
+          "relaxing",
+          "duration:119s"
+        ]
+      },
+      {
+        "file": "447806__florianreichelt__light-wooshes.wav",
+        "volume": 0.3,
+        "tags": [
+          "nature",
+          "peaceful",
+          "serene",
+          "duration:11s"
+        ]
+      }
+    ],
+    "adventurous": [
+      {
+        "file": "381153__16coreyn__wind-trees-and-tags.wav",
+        "volume": 0.3,
+        "tags": [
+          "adventure",
+          "epic",
+          "heroic",
+          "duration:22s"
+        ]
+      },
+      {
+        "file": "189688__youmenanna__dog-scratching-itself-with-tags-jingling-foley.mp3",
+        "volume": 0.3,
+        "tags": [
+          "adventure",
+          "epic",
+          "heroic",
+          "duration:14s"
+        ]
+      },
+      {
+        "file": "381153__16coreyn__wind-trees-and-tags.wav",
+        "volume": 0.3,
+        "tags": [
+          "energetic",
+          "upbeat",
+          "exciting",
+          "duration:22s"
+        ]
+      },
+      {
+        "file": "381153__16coreyn__wind-trees-and-tags.wav",
+        "volume": 0.3,
+        "tags": [
+          "action",
+          "dynamic",
+          "adventure",
+          "duration:22s"
+        ]
+      },
+      {
+        "file": "381153__16coreyn__wind-trees-and-tags.wav",
+        "volume": 0.3,
+        "tags": [
+          "orchestral",
+          "triumphant",
+          "epic",
+          "duration:22s"
+        ]
+      }
+    ],
+    "romantic": [
+      {
+        "file": "764348__shangusburger__crwdwalla_soft-conference-room-walla-american-english-library_shanevincent_gsc24_spacedomni-mk012.wav",
+        "volume": 0.3,
+        "tags": [
+          "romantic",
+          "love",
+          "soft",
+          "duration:24s"
+        ]
+      },
+      {
+        "file": "763898__shangusburger__crwdwalla_soft-conference-room-walla-american-english-library_shanevincent_gsc24_xy-akg214-96k.wav",
+        "volume": 0.3,
+        "tags": [
+          "romantic",
+          "love",
+          "soft",
+          "duration:24s"
+        ]
+      },
+      {
+        "file": "266419__shadowisp__ancient-spirits.wav",
+        "volume": 0.3,
+        "tags": [
+          "gentle",
+          "warm",
+          "tender",
+          "duration:119s"
+        ]
+      },
+      {
+        "file": "196101__aiwha__piano-note-1.wav",
+        "volume": 0.3,
+        "tags": [
+          "piano",
+          "romantic",
+          "beautiful",
+          "duration:9s"
+        ]
+      },
+      {
+        "file": "381153__16coreyn__wind-trees-and-tags.wav",
+        "volume": 0.3,
+        "tags": [
+          "emotional",
+          "heartfelt",
+          "romantic",
+          "duration:22s"
+        ]
+      }
+    ],
+    "whimsical": [
+      {
+        "file": "266419__shadowisp__ancient-spirits.wav",
+        "volume": 0.3,
+        "tags": [
+          "whimsical",
+          "playful",
+          "magical",
+          "duration:119s"
+        ]
+      },
+      {
+        "file": "423446__florianreichelt__an-old-radio-playing-in-a-sri-lankan-sewing-factory.wav",
+        "volume": 0.3,
+        "tags": [
+          "whimsical",
+          "playful",
+          "magical",
+          "duration:16s"
+        ]
+      },
+      {
+        "file": "381153__16coreyn__wind-trees-and-tags.wav",
+        "volume": 0.3,
+        "tags": [
+          "fairy",
+          "fantasy",
+          "whimsical",
+          "duration:22s"
+        ]
+      },
+      {
+        "file": "381153__16coreyn__wind-trees-and-tags.wav",
+        "volume": 0.3,
+        "tags": [
+          "bells",
+          "sparkle",
+          "magical",
+          "duration:22s"
+        ]
+      },
+      {
+        "file": "423446__florianreichelt__an-old-radio-playing-in-a-sri-lankan-sewing-factory.wav",
+        "volume": 0.3,
+        "tags": [
+          "quirky",
+          "fun",
+          "playful",
+          "duration:16s"
+        ]
+      }
+    ]
+  }
+}

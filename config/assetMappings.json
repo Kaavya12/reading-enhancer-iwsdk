@@ -1,0 +1,66 @@
+{
+  "mood_colors": {
+    "tense": {
+      "primary": [139, 0, 0],
+      "secondary": [255, 69, 0],
+      "intensity_multiplier": 1.2
+    },
+    "peaceful": {
+      "primary": [135, 206, 235],
+      "secondary": [144, 238, 144],
+      "intensity_multiplier": 0.8
+    },
+    "mysterious": {
+      "primary": [75, 0, 130],
+      "secondary": [25, 25, 112],
+      "intensity_multiplier": 1.0
+    },
+    "adventurous": {
+      "primary": [255, 140, 0],
+      "secondary": [255, 215, 0],
+      "intensity_multiplier": 1.1
+    },
+    "romantic": {
+      "primary": [255, 182, 193],
+      "secondary": [255, 105, 180],
+      "intensity_multiplier": 0.9
+    },
+    "dark": {
+      "primary": [20, 20, 20],
+      "secondary": [50, 50, 50],
+      "intensity_multiplier": 1.3
+    },
+    "whimsical": {
+      "primary": [255, 182, 193],
+      "secondary": [173, 216, 230],
+      "intensity_multiplier": 0.7
+    }
+  },
+  "setting_audio": {
+    "urban": ["city-traffic-distant.mp3", "footsteps-echo.mp3"],
+    "forest": ["birds-chirping.mp3", "wind-through-trees.mp3"],
+    "ocean": ["waves-crashing.mp3", "seagulls.mp3"],
+    "indoor": ["fireplace-crackling.mp3", "clock-ticking.mp3"],
+    "space": ["city-traffic-distant.mp3"],
+    "fantasy": ["wind-through-trees.mp3"],
+    "historical": ["clock-ticking.mp3", "distant-voices.mp3"]
+  },
+  "weather_audio": {
+    "rainy": ["rain-gentle.mp3"],
+    "stormy": ["rain-heavy.mp3", "thunder-distant.mp3", "storm.mp3"],
+    "snowy": ["wind-howling.mp3"],
+    "foggy": ["wind-howling.mp3"]
+  },
+  "weather_particles": {
+    "rainy": "rain",
+    "snowy": "snow",
+    "foggy": "fog",
+    "stormy": "rain"
+  },
+  "mood_particles": {
+    "whimsical": "sparkles",
+    "dark": "fog",
+    "mysterious": "fog",
+    "romantic": "sparkles"
+  }
+}

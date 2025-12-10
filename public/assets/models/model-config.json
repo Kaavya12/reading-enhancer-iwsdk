@@ -1,0 +1,88 @@
+{
+  "tense": [
+    {
+      "file": "cloud_lightning.glb",
+      "position": [2, 1.5, -3],
+      "scale": 0.5,
+      "rotation": [0, 0, 0]
+    },
+    {
+      "file": "wall_with_gates.glb",
+      "position": [-2, 0, -4],
+      "scale": 0.8,
+      "rotation": [0, 45, 0]
+    }
+  ],
+  "peaceful": [
+    {
+      "file": "stylized_tree.glb",
+      "position": [1.5, 0, -2.5],
+      "scale": 0.6,
+      "rotation": [0, 0, 0]
+    },
+    {
+      "file": "stylized_clouds.glb",
+      "position": [-1, 2, -3],
+      "scale": 1.2,
+      "rotation": [0, 0, 0]
+    }
+  ],
+  "mysterious": [
+    {
+      "file": "magical_orb.glb",
+      "position": [0, 1.8, -2],
+      "scale": 0.4,
+      "rotation": [0, 0, 0]
+    },
+    {
+      "file": "crystals.glb",
+      "position": [1, 0.5, -3],
+      "scale": 0.5,
+      "rotation": [0, 30, 0]
+    },
+    {
+      "file": "water_orb.glb",
+      "position": [-1.5, 1, -2.5],
+      "scale": 0.3,
+      "rotation": [0, 0, 0]
+    }
+  ],
+  "adventurous": [
+    {
+      "file": "gradient_fantasy_sword.glb",
+      "position": [2, 1, -2],
+      "scale": 0.5,
+      "rotation": [0, 45, 0]
+    }
+  ],
+  "romantic": [
+    {
+      "file": "color_orb.glb",
+      "position": [0, 1.5, -2],
+      "scale": 0.4,
+      "rotation": [0, 0, 0]
+    }
+  ],
+  "dark": [
+    {
+      "file": "fantasy_sky_background.glb",
+      "position": [0, 0, -5],
+      "scale": 1.5,
+      "rotation": [0, 0, 0]
+    }
+  ],
+  "whimsical": [
+    {
+      "file": "low_poly_tree_scene_free.glb",
+      "position": [0, 0, -3],
+      "scale": 0.7,
+      "rotation": [0, 0, 0]
+    },
+    {
+      "file": "color_orb.glb",
+      "position": [1, 1.5, -2],
+      "scale": 0.3,
+      "rotation": [0, 0, 0]
+    }
+  ]
+}
